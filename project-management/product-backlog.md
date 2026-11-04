@@ -40,6 +40,15 @@ This product backlog identifies the initial features and requirements proposed f
 - The system validates required information before saving changes.
 - Updated product information is displayed to customers.
 - Producers cannot edit listings belonging to other producers.
+
+- ### PB03 — Update Seasonal Availability
+
+- An approved producer can update the availability of their own products.
+- The producer can mark a product as available, unavailable or seasonal.
+- The producer can update the quantity of stock available.
+- Customers can see the latest product availability.
+- Products marked as unavailable cannot be ordered.
+- The system prevents customers from ordering quantities greater than the available stock.
 ## 3. Initial Sprint Considerations
 
 The group should consider the following activities when planning development:
