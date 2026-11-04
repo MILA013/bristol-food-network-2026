@@ -24,6 +24,14 @@ This product backlog identifies the initial features and requirements proposed f
 | PB11 | As a customer, I want to view product origin and food safety information. | Medium |
 | PB12 | As a customer, I want to receive information about surplus produce discounts. | Low |
 
+## Acceptance Criteria
+
+### PB01 — Create Product Listing
+
+- A registered and approved producer can create a product listing.
+- The producer can enter the product name, description, price and available quantity.
+- Required information must be provided before the listing is saved.
+- The saved product listing becomes available for customers to view.
 ## 3. Initial Sprint Considerations
 
 The group should consider the following activities when planning development:
