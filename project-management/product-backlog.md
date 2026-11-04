@@ -49,6 +49,41 @@ This product backlog identifies the initial features and requirements proposed f
 - Customers can see the latest product availability.
 - Products marked as unavailable cannot be ordered.
 - The system prevents customers from ordering quantities greater than the available stock.
+
+  ### PB04 — Browse Product Categories
+
+- Customers can view the available product categories.
+- Customers can select a category to browse its products.
+- Each product displays its name, price and availability.
+- Only active and available products appear in the category listings.
+- Customers can open a product listing to view more information.
+- If a category has no available products, the system displays an appropriate message.
+
+- ### PB05 — Search for Products
+
+- Customers can search for products using keywords.
+- The system displays products matching the search term.
+- Search results show product names, prices and availability.
+- Customers can open a product from the search results.
+- If no products match, an appropriate message is displayed.
+
+### PB06 — Place Single-Vendor Orders
+
+- Customers can select products from one producer.
+- Customers can specify the quantity of each product.
+- The system calculates the total order cost.
+- Customers can review their order before confirming it.
+- The system checks product availability before accepting an order.
+- Customers receive an order confirmation after successful checkout.
+
+### PB07 — Place Multi-Vendor Orders
+
+- Customers can add products from multiple producers to one basket.
+- The system identifies which producer supplies each product.
+- Customers can review all products before checkout.
+- The system calculates the combined order total.
+- The system creates producer-specific order allocations.
+- Customers receive confirmation after successful checkout.
 ## 3. Initial Sprint Considerations
 
 The group should consider the following activities when planning development:
