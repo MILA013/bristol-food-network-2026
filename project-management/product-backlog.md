@@ -32,6 +32,14 @@ This product backlog identifies the initial features and requirements proposed f
 - The producer can enter the product name, description, price and available quantity.
 - Required information must be provided before the listing is saved.
 - The saved product listing becomes available for customers to view.
+- 
+- ### PB02 — Edit Product Information
+
+- A registered and approved producer can edit their own product listings.
+- The producer can update product names, descriptions, prices and available quantities.
+- The system validates required information before saving changes.
+- Updated product information is displayed to customers.
+- Producers cannot edit listings belonging to other producers.
 ## 3. Initial Sprint Considerations
 
 The group should consider the following activities when planning development:
