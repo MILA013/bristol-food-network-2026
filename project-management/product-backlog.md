@@ -1,0 +1,53 @@
+# Product Backlog
+
+## Project
+Bristol Regional Food Network – Digital Marketplace
+
+## 1. Purpose
+
+This product backlog identifies the initial features and requirements proposed for the Digital Marketplace. It will be reviewed and prioritised by the project group.
+
+## 2. Product Backlog Items
+
+| ID | User Story | Priority |
+|---|---|---|
+| PB01 | As a producer, I want to create a product listing so customers can view my products. | High |
+| PB02 | As a producer, I want to edit product information so listings remain accurate. | High |
+| PB03 | As a producer, I want to update seasonal availability so customers can see current stock. | High |
+| PB04 | As a customer, I want to browse product categories so I can discover local food. | High |
+| PB05 | As a customer, I want to search for products so I can find specific items. | Medium |
+| PB06 | As a customer, I want to place an order from one producer. | High |
+| PB07 | As a customer, I want to order from multiple producers in one checkout. | High |
+| PB08 | As the network, I want order items allocated to the correct producers. | High |
+| PB09 | As the network, I want to calculate a 5% commission on transactions. | High |
+| PB10 | As a producer, I want to view settlement information. | Medium |
+| PB11 | As a customer, I want to view product origin and food safety information. | Medium |
+| PB12 | As a customer, I want to receive information about surplus produce discounts. | Low |
+
+## 3. Initial Sprint Considerations
+
+The group should consider the following activities when planning development:
+
+- Analyse the major business processes.
+- Identify stakeholders and their responsibilities.
+- Develop the strategic BPMN model.
+- Propose and agree two major functionalities.
+- Develop the required i* and operational BPMN models.
+- Implement executable business processes using Camunda.
+
+## 4. Backlog Management
+
+The backlog should be updated as requirements become clearer.
+
+The group should:
+- Review and agree priorities.
+- Assign tasks to group members.
+- Add acceptance criteria to individual backlog items.
+- Record completed work through GitHub commits.
+- Update the backlog when requirements change.
+
+## 5. Review Status
+
+**Status:** Initial draft – pending group review and agreement.
+
+The priorities in this document are proposed starting points and should be confirmed by the group.
