@@ -84,6 +84,31 @@ This product backlog identifies the initial features and requirements proposed f
 - The system calculates the combined order total.
 - The system creates producer-specific order allocations.
 - Customers receive confirmation after successful checkout.
+
+### PB08 — Allocate Orders to Producers
+
+- The system identifies the producer responsible for each ordered product.
+- Products from multi-vendor orders are allocated to the correct producers.
+- Each producer can view their assigned order items.
+- Producers cannot access orders belonging to other producers.
+- The system records the status of each producer's order allocation.
+
+### PB09 — Calculate 5% Commission
+
+- The system calculates a 5% commission on eligible transactions.
+- The commission amount is calculated accurately.
+- The system records the commission associated with each transaction.
+- The producer's settlement amount reflects the commission deduction.
+- Administrators can view commission records.
+
+### PB10 — View Producer Settlement Information
+
+- Producers can view their settlement records.
+- Settlement information includes relevant order payments.
+- The system displays commission deductions.
+- The system calculates the amount payable to each producer.
+- Settlement records identify the relevant weekly settlement period.
+- Producers cannot access other producers' settlement information
 ## 3. Initial Sprint Considerations
 
 The group should consider the following activities when planning development:
