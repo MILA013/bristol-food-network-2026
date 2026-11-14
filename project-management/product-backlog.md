@@ -109,6 +109,25 @@ This product backlog identifies the initial features and requirements proposed f
 - The system calculates the amount payable to each producer.
 - Settlement records identify the relevant weekly settlement period.
 - Producers cannot access other producers' settlement information
+
+- ### PB11 — View Product Origin and Food Safety Information
+
+- Customers can view the origin of each product.
+- Product listings display the producer's name and farm location.
+- Relevant products display harvest dates.
+- Allergen information is available where applicable.
+- Best-before information is displayed where applicable.
+- Producers can update the food safety information for their own products.
+
+### PB12 — Receive Surplus Produce Discounts
+
+- Producers can identify products with surplus stock.
+- Producers can apply discounts to surplus products.
+- Customers can view discounted surplus products.
+- Discounted products display their updated prices.
+- Customers can see relevant surplus produce notifications.
+- The system prevents customers from ordering more than the available surplus stock.
+  
 ## 3. Initial Sprint Considerations
 
 The group should consider the following activities when planning development:
