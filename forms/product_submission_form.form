@@ -1,0 +1,104 @@
+{
+  "components": [
+    {
+      "label": "Product Name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0dux20s",
+        "columns": null
+      },
+      "id": "Field_0i9j4i7",
+      "key": "productName",
+      "description": "productName"
+    },
+    {
+      "label": "Product Description",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_0iwrhdn",
+        "columns": null
+      },
+      "id": "Field_1aeg0t5",
+      "key": "productDescription",
+      "description": "productDescription"
+    },
+    {
+      "label": "Quantity Available",
+      "type": "number",
+      "layout": {
+        "row": "Row_0iwrhdn",
+        "columns": null
+      },
+      "id": "Field_0kb7w9v",
+      "key": "quantity",
+      "decimalDigits": 0,
+      "increment": "1"
+    },
+    {
+      "label": "Price (£)",
+      "type": "number",
+      "layout": {
+        "row": "Row_002dv5u",
+        "columns": null
+      },
+      "id": "Field_0s2cs1p",
+      "key": "price",
+      "decimalDigits": 2,
+      "increment": "0.01",
+      "disabled": false,
+      "readonly": false
+    },
+    {
+      "label": "Product Category",
+      "values": [
+        {
+          "label": "Vegetables",
+          "value": "vegetables"
+        },
+        {
+          "label": "Fruits",
+          "value": "fruits"
+        },
+        {
+          "label": "Dairy",
+          "value": "dairy"
+        },
+        {
+          "label": "Bakery",
+          "value": "bakery"
+        },
+        {
+          "label": "Other",
+          "value": "other"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_1n6ok5l",
+        "columns": null
+      },
+      "id": "Field_1am1snr",
+      "key": "productCategory"
+    },
+    {
+      "subtype": "date",
+      "dateLabel": "Expiry Date",
+      "type": "datetime",
+      "layout": {
+        "row": "Row_1ulv1rl",
+        "columns": null
+      },
+      "id": "Field_0m24b39",
+      "key": "expiryDate"
+    }
+  ],
+  "type": "default",
+  "id": "product_submission_form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.52.0"
+  },
+  "schemaVersion": 19
+}

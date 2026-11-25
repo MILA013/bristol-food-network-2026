@@ -1,0 +1,43 @@
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+
+# Local Docker data
+camunda-runtime/data/
+camunda-runtime/logs/
+# Camunda secrets
+camunda-runtime/secrets/
+camunda-runtime/connector-secrets.txt
+
+# Camunda bundled tests
+camunda-runtime/tests/
+camunda-runtime/tests-lightweight/
