@@ -41,3 +41,5 @@ camunda-runtime/connector-secrets.txt
 # Camunda bundled tests
 camunda-runtime/tests/
 camunda-runtime/tests-lightweight/
+# Generated Camunda data
+camunda-runtime/camunda-data/
