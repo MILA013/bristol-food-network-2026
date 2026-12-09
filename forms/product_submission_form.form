@@ -90,6 +90,19 @@
       },
       "id": "Field_0m24b39",
       "key": "expiryDate"
+    },
+    {
+      "label": "Producer Name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_06b3an0",
+        "columns": null
+      },
+      "id": "Field_1r5khpr",
+      "key": "producerName",
+      "validate": {
+        "required": true
+      }
     }
   ],
   "type": "default",

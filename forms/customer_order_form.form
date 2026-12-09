@@ -1,0 +1,141 @@
+{
+  "components": [
+    {
+      "label": "Customer Name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0h82ux2",
+        "columns": null
+      },
+      "id": "Field_0fijxip",
+      "key": "customerName",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Customer Email",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1oypdi9",
+        "columns": null
+      },
+      "id": "Field_1rdk384",
+      "key": "customerEmail",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Product Name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0dhu8dx",
+        "columns": null
+      },
+      "id": "Field_0zzs61u",
+      "key": "productName",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Order Quantity",
+      "type": "number",
+      "layout": {
+        "row": "Row_1uhlj7r",
+        "columns": null
+      },
+      "id": "Field_0kbptkt",
+      "key": "orderQuantity",
+      "validate": {
+        "required": true,
+        "min": "1"
+      },
+      "decimalDigits": 0
+    },
+    {
+      "label": "Second Product Name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1sc22wk",
+        "columns": null
+      },
+      "id": "Field_1s77z83",
+      "key": "secondProductName"
+    },
+    {
+      "label": "Second Product Quantity",
+      "type": "number",
+      "layout": {
+        "row": "Row_1h6mej3",
+        "columns": null
+      },
+      "id": "Field_0fedrdj",
+      "key": "secondProductQuantity",
+      "validate": {
+        "min": "1"
+      }
+    },
+    {
+      "label": "Payment Method",
+      "values": [
+        {
+          "label": "Debit Card",
+          "value": "debit_card"
+        },
+        {
+          "label": "Credit Card",
+          "value": "credit_card"
+        },
+        {
+          "label": "PayPal",
+          "value": "paypal"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_1udkuev",
+        "columns": null
+      },
+      "id": "Field_1tryuin",
+      "key": "paymentMethod",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Simulated Payment Result",
+      "values": [
+        {
+          "label": "Successful",
+          "value": "success"
+        },
+        {
+          "label": "Failed",
+          "value": "failed"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_06u04v7",
+        "columns": null
+      },
+      "id": "Field_15bes7m",
+      "key": "paymentResult",
+      "validate": {
+        "required": true
+      },
+      "defaultValue": "success"
+    }
+  ],
+  "type": "default",
+  "id": "customer_order_form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.52.0"
+  },
+  "schemaVersion": 19
+}

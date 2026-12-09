@@ -1,0 +1,41 @@
+{
+  "components": [
+    {
+      "label": "Retry Payment Result",
+      "values": [
+        {
+          "label": "Value",
+          "value": "value"
+        },
+        {
+          "label": "Successful",
+          "value": "success"
+        },
+        {
+          "label": "Failed",
+          "value": "failed"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_0wh2zpx",
+        "columns": null
+      },
+      "id": "Field_13utup4",
+      "key": "paymentResult",
+      "validate": {
+        "required": true
+      },
+      "defaultValue": "success"
+    }
+  ],
+  "type": "default",
+  "id": "payment_retry_form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.52.0"
+  },
+  "schemaVersion": 19
+}

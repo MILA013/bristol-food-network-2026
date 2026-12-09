@@ -1,54 +1,61 @@
-
 from datetime import date
+import math
 
 
 def validate_product(product):
-    """Validate a producer's product information."""
+
     errors = []
 
-    name = str(product.get("productName") or "").strip()
+    # Validate producer name
+    if not str(product.get("producerName") or "").strip():
+        errors.append("Producer name is required.")
 
-    if not name:
+    # Validate product name
+    if not str(product.get("productName") or "").strip():
         errors.append("Product name is required.")
 
+    # Validate price
     try:
         price = float(product.get("price"))
-        if price <= 0:
-            errors.append("Price must be greater than zero.")
-    except (TypeError, ValueError):
-        errors.append("A valid price is required.")
 
+        if not math.isfinite(price) or price <= 0:
+            errors.append("Price must be greater than zero.")
+
+    except (ValueError, TypeError):
+        errors.append("Invalid product price.")
+
+    # Validate quantity
     try:
         quantity = float(product.get("quantity"))
-        if quantity < 0 or not quantity.is_integer():
-            errors.append("Quantity must be a non-negative whole number.")
-    except (TypeError, ValueError):
-        errors.append("A valid quantity is required.")
 
+        if quantity < 0 or not quantity.is_integer():
+            errors.append(
+                "Quantity must be a non-negative whole number."
+            )
+
+    except (ValueError, TypeError):
+        errors.append("Invalid product quantity.")
+
+    # Validate expiry date
     expiry = product.get("expiryDate")
 
     if not expiry:
         errors.append("Expiry date is required.")
+
     else:
         try:
-            expiry_date = date.fromisoformat(str(expiry)[:10])
-            if expiry_date < date.today():
-                errors.append("Expiry date cannot be in the past.")
-        except ValueError:
-            errors.append("Expiry date is invalid.")
+            expiry_date = date.fromisoformat(
+                str(expiry)[:10]
+            )
 
+            if expiry_date < date.today():
+                errors.append("Product has expired.")
+
+        except (ValueError, TypeError):
+            errors.append("Invalid expiry date.")
+
+    # Return validation results
     return {
         "productValid": len(errors) == 0,
         "validationErrors": errors
     }
-
-
-if __name__ == "__main__":
-    sample_product = {
-        "productName": "Fresh Apples",
-        "price": 2.50,
-        "quantity": 20,
-        "expiryDate": "2026-12-15"
-    }
-
-    print(validate_product(sample_product))
